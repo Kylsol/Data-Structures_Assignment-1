@@ -1,7 +1,7 @@
 from product_data import products
 # TODO: Step 1 - Print out the products to see the data that you are working with.
 
-print(products[2])
+print(products)
 
 
 # TODO: Step 2 - Create a list called customer_preferences and store the user preference in this list.
@@ -79,6 +79,4 @@ for r in results:
 
 # DESIGN MEMO (write below in a comment):
 # 1. What core operations did you use (e.g., intersections, loops)? Why?
-#I used many loops, this helped me cycle through each record in my list
 # 2. How might this code change if you had 1000+ products?
-#If my dataset grew, I would probably use a databse and use indexing to filter through data more efficiently, but the logic would remian the same

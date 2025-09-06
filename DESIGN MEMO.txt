@@ -1,0 +1,29 @@
+
+# DESIGN MEMO (write below in a comment):
+# 1. What core operations did you use (e.g., intersections, loops)? Why?
+I used many loops, this helped me cycle through each record in my list. 
+To find matching tags I used a set intersection (product_tags & customer_tags)
+I used sorting to print my final list in descending order by most matches to least and then by name
+
+# 2. How might this code change if you had 1000+ products?
+If my dataset grew, I  might not show all matches, just the top few
+If my dataset grew even more, I would probably use a database and use indexing to filter through data more efficiently, 
+but the logic would remian the same
+
+
+
+
+
+# DESIGN MEMO
+# 1. What core operations did you use (e.g., intersections, loops)? Why?
+#    - I used a for loop to go through every product in the list.
+#    - I used a set intersection (product_tags & customer_tags) to quickly find matching tags,
+#      because sets make membership tests and intersections efficient.
+#    - I used sorting to order the recommendations by match count (descending) and then by name.
+#
+# 2. How might this code change if you had 1000+ products?
+#    - The logic would stay the same, but efficiency would matter more.
+#    - Using sets for tags helps scale because intersections are fast compared to list scans.
+#    - With many products, I might avoid printing all results and instead return only the top N matches.
+#    - If the catalog grew even larger (like tens of thousands of products), I might store products in a database
+#      or use indexing/search tools to reduce the number of comparisons instead of looping through everything.
